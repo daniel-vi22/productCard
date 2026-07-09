@@ -70,16 +70,16 @@
 }
 
 .product-header{
-  margin: 18px 0 8px 0;
+  margin: 12px 0 4px 0;
   font-size: 50px;
   color: var(--txtC0);
   font-family: var(--font-name), sans-serif;
 }
 
 .line {
-  margin: 0 0 12px 0;
+  margin: 0 0 6px 0;
   background-color: var(--bg4);
-  height: 1px;
+  height: 2px;
   width: 400px;
   opacity: 0.1;
 }
@@ -88,7 +88,7 @@
   margin: 0;
 }
  .product-info .info-header {
-  margin: 0 0 10px 0;
+  margin: 0 0 6px 0;
   font-size: 20px;
   color: var(--txtC0);
   font-family: var(--font-name), sans-serif;
@@ -106,7 +106,7 @@
 }
 
 .product-opt .opt-header{
-  margin: 0 0 8px 0;
+  margin: 0 0 2px 0;
   font-size: 20px;
   color: var(--txtC0);
   font-family: var(--font-name), sans-serif;
@@ -133,15 +133,15 @@
 
 .product-price .new-price{
   margin: 0;
-  font-size: 32px;
+  font-size: 28px;
   color: var(--txtC0);
   font-family: var(--font-name), sans-serif;
 }
 
 .product-price .old-price{
-  margin: 0 0 0 7px;
+  margin: 0 0 0 6px;
   text-decoration: line-through;
-  font-size: 20px;
+  font-size: 16px;
   color: var(--txtC0);
   font-family: var(--font-name), sans-serif;
 }
